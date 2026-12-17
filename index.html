@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FBFAF6">
+<meta name="description" content="Meet people with shared interests, follow campus life, make plans and share study materials. Explore Paru, the coming-soon university community app.">
+<title>Paru — Campus life</title>
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="icon" href="assets/favicon.svg?v=paru-cap-20261017" type="image/svg+xml" sizes="any">
+<link rel="preload" href="assets/fonts/inter-400.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/inter-700.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/paru-concepts.png" as="image">
+<link rel="stylesheet" href="styles.css">
+<script src="content.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body id="top">
+<svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="discover" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2m1-15a3 3 0 0 1 0 6m3 3a5 5 0 0 1 2 4v2"/></symbol>
+<symbol id="feed" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8m-8 4h8m-8 4h5"/></symbol>
+<symbol id="campus" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6-10 6-10-6Zm4 3v6c4 3 8 3 12 0v-6m4-3v9"/></symbol>
+<symbol id="chats" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 1-8 8H4l-2 2V11a9 9 0 0 1 18 0Z"/><path d="M7 10h8m-8 4h5"/></symbol>
+<symbol id="library" viewBox="0 0 24 24"><path d="M3 4h4v16H3zm7 0h4v16h-4zm7 1 3-1 3 15-3 1z"/></symbol>
+</defs></svg>
+<a class="skip-link" href="#main" data-copy="nav.skip">Skip to content</a>
+<header class="site-header"><div class="container header-inner">
+<a class="brand" href="#top" aria-label="Paru"><img src="assets/logo.png" width="42" height="40" alt=""><span>Paru</span></a>
+<nav id="navigation" class="main-nav" aria-label="Main navigation"><a href="#app-preview" data-copy="nav.app">The app</a><a href="#campus-life" data-copy="nav.life">Campus life</a><a href="#questions" data-copy="nav.questions">Questions</a></nav>
+<div class="header-actions"><div class="language-switch js-only" role="group" aria-label="Choose language" data-label="nav.language"><button type="button" data-language="en" aria-pressed="true" lang="en">EN</button><button type="button" data-language="ru" aria-pressed="false" lang="ru">RU</button></div><span class="launch-status"><span class="status-dot" aria-hidden="true"></span><span data-copy="nav.soon">Coming soon</span></span><button class="menu-toggle icon-button js-only" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open menu" data-label="nav.menu"><svg class="icon" aria-hidden="true"><use href="#menu"/></svg></button></div>
+</div></header>
+<main id="main">
+<section class="hero container" aria-labelledby="hero-title">
+<div class="hero-copy"><h1 id="hero-title"><span data-copy="hero.line1">Find your people.</span><span class="hero-accent" data-copy="hero.line2">Make university yours.</span></h1><p class="lead" data-copy="hero.body">Someone to study with. A plan for after class. Notes worth sharing. Bring your university life together in Paru.</p><div class="hero-actions"><span class="hero-status"><span class="status-dot" aria-hidden="true"></span><span data-copy="hero.availability">Coming soon</span></span><a class="button primary" href="#app-preview"><span data-copy="hero.cta">Preview Paru</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a class="text-link" href="#campus-life" data-copy="hero.secondary">What is Paru?</a></div></div>
+<figure class="hero-visual"><div class="hero-stage"><div class="hero-word" aria-hidden="true">Paru</div><div class="concept-phone hero-phone-back" style="--concept:25%" role="img" aria-label="Generated Feed concept illustration"></div><div class="concept-phone hero-phone-front" style="--concept:0%" role="img" aria-label="Generated Discover concept illustration"></div></div><figcaption data-copy="hero.caption">Illustrative concept. Final app design may differ.</figcaption></figure>
+</section>
+<section class="explore section-space" id="app-preview" aria-labelledby="explore-title"><div class="container">
+<div class="section-intro"><h2 id="explore-title" data-copy="explore.title">Your university life, connected.</h2><p data-copy="explore.body">Five places for the people, conversations and plans that make a university day yours. Take a look around.</p></div>
+<div class="preview-tabs js-only" role="tablist" aria-label="Explore the five Paru tabs" data-label="explore.tablist">
+<button id="tab-discover" type="button" role="tab" aria-selected="true" aria-controls="preview-panel" data-tab="discover"><svg class="icon" aria-hidden="true"><use href="#discover"/></svg><span data-copy="screens.discover.label">Discover</span></button>
+<button id="tab-feed" type="button" role="tab" aria-selected="false" aria-controls="preview-panel" tabindex="-1" data-tab="feed"><svg class="icon" aria-hidden="true"><use href="#feed"/></svg><span data-copy="screens.feed.label">Feed</span></button>
+<button id="tab-campus" type="button" role="tab" aria-selected="false" aria-controls="preview-panel" tabindex="-1" data-tab="campus"><svg class="icon" aria-hidden="true"><use href="#campus"/></svg><span data-copy="screens.campus.label">Campus</span></button>
+<button id="tab-chats" type="button" role="tab" aria-selected="false" aria-controls="preview-panel" tabindex="-1" data-tab="chats"><svg class="icon" aria-hidden="true"><use href="#chats"/></svg><span data-copy="screens.chats.label">Chats</span></button>
+<button id="tab-library" type="button" role="tab" aria-selected="false" aria-controls="preview-panel" tabindex="-1" data-tab="library"><svg class="icon" aria-hidden="true"><use href="#library"/></svg><span data-copy="screens.library.label">Library</span></button>
+</div>
+<div class="preview-panel" id="preview-panel" role="tabpanel" aria-labelledby="tab-discover" tabindex="0">
+<figure class="preview-figure"><div class="preview-mat"><div id="preview-image" class="concept-phone preview-phone" role="img" aria-label="Generated Discover concept illustration"></div></div><figcaption data-copy="explore.caption">Illustrative concept. Final app design may differ.</figcaption></figure>
+<div class="preview-copy" id="preview-copy"><h3 id="preview-title">Start with something in common.</h3><p id="preview-description">Find people who share your interests, from studying and languages to sports and a good conversation.</p><ul class="feature-points" id="preview-points"><li>Profiles with shared interests</li><li>University filters</li><li>Connect at your own pace</li></ul></div>
+</div><noscript><p class="no-script-links">Paru brings together Discover, Feed, Campus, Chats and Library. Enable JavaScript to explore each feature.</p></noscript>
+</div></section>
+<section class="campus-life section-space" id="campus-life" aria-labelledby="life-title"><div class="container life-layout">
+<div class="life-heading"><h2 id="life-title" data-copy="life.title">For everything around the timetable.</h2><p data-copy="life.body">The best parts of university often start with a small connection.</p></div>
+<div class="life-stories">
+<article><h3 data-copy="life.peopleTitle">A familiar face.</h3><p data-copy="life.peopleBody">Meet someone who shares your interests, then pick up the conversation in Chats.</p><a href="#app-preview" class="story-link" data-select="discover"><span data-copy="screens.discover.label">Discover</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></article>
+<article><h3 data-copy="life.plansTitle">A reason to go.</h3><p data-copy="life.plansBody">Find a campus event, RSVP and make room for it in your calendar.</p><a href="#app-preview" class="story-link" data-select="campus"><span data-copy="screens.campus.label">Campus</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></article>
+<article><h3 data-copy="life.studyTitle">A little help with the next exam.</h3><p data-copy="life.studyBody">Find useful notes in the Library. Save them to a collection or download them for later.</p><a href="#app-preview" class="story-link" data-select="library"><span data-copy="screens.library.label">Library</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></article>
+</div></div></section>
+<section class="comfort section-space container" aria-labelledby="comfort-title"><div class="section-intro"><h2 id="comfort-title" data-copy="comfort.title">Make yourself at home.</h2><p data-copy="comfort.body">Small choices that help Paru feel like your space.</p></div>
+<dl class="comfort-list"><div><dt data-copy="comfort.language">Russian or English</dt><dd data-copy="comfort.languageBody">Use the app in the language that feels natural.</dd></div><div><dt data-copy="comfort.theme">Light or dark</dt><dd data-copy="comfort.themeBody">Choose a theme or follow your device settings.</dd></div><div><dt data-copy="comfort.control">Your controls, close by</dt><dd data-copy="comfort.controlBody">Manage notifications, block people and report content from the app.</dd></div></dl></section>
+<section class="questions section-space container" id="questions" aria-labelledby="faq-title"><h2 id="faq-title" data-copy="faq.title">A few things to know.</h2><div class="faq-list">
+<details><summary><span data-copy="faq.items.0.q">When can I download Paru?</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary><p data-copy="faq.items.0.a">Paru is coming soon. Public download links are not available yet. This page gives you a look at the app ahead of launch.</p></details>
+<details><summary><span data-copy="faq.items.1.q">Who is Paru for?</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary><p data-copy="faq.items.1.a">People aged 17 and over at supported universities in Russia. Registration verifies ownership of an approved university email address, not current student enrollment. Supported universities will be confirmed at launch.</p></details>
+<details><summary><span data-copy="faq.items.2.q">Will Paru be free?</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary><p data-copy="faq.items.2.a">Paru is planned to be free at launch, with no subscription or paid tiers.</p></details>
+<details><summary><span data-copy="faq.items.3.q">Can I use study materials offline?</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary><p data-copy="faq.items.3.a">Yes. Materials you download in the Library are available on your device without an internet connection. Finding and downloading new resources requires a connection.</p></details>
+<details><summary><span data-copy="faq.items.4.q">What controls do I have?</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary><p data-copy="faq.items.4.a">You can block people, report content, adjust notifications and request account deletion in the app. App privacy documents will be available before registration opens.</p></details>
+</div></section>
+<section class="closing"><div class="container closing-inner"><div><h2 data-copy="closing.title">Your next connection starts here.</h2><p data-copy="closing.body">Paru is coming soon. Until then, take a closer look at the app.</p></div><a class="button primary" href="#app-preview"><span data-copy="closing.cta">Explore Paru</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div></section>
+</main>
+<footer class="site-footer container"><div class="footer-top"><a class="brand" href="#top" aria-label="Paru"><img src="assets/logo.png" width="42" height="40" alt=""><span>Paru</span></a><p data-copy="footer.tagline">People, plans and a little help with university.</p><a href="#top" class="text-link"><span data-copy="footer.top">Back to top</span><svg class="icon arrow-up" aria-hidden="true"><use href="#arrow"/></svg></a></div><nav class="footer-legal-nav" aria-label="Legal documents" data-label="footer.legalNav"><a href="privacy-policy.html" hreflang="en" data-legal-page="privacy" data-copy="footer.privacy">Privacy policy</a><a href="terms-of-service.html" hreflang="en" data-legal-page="terms" data-copy="footer.terms">Terms of use</a></nav><div class="footer-bottom"><p data-copy="footer.availability">Coming soon. Download links will appear here at launch.</p><p data-copy="footer.previewNote">Illustrative concepts. Final app design may differ.</p></div></footer>
+</body>
+</html>
